@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECH_SAGA_PUNISHER_V2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="boot-overlay">
+    <div id="boot-content"></div>
+</div>
+<div id="monitor-case">
+    <div id="screen">
+        <div id="bios-screen"><div id="bios-text"></div></div>
+        
+        <div id="bsod-screen">
+            <p>A problem has been detected and Windows has been shut down.</p>
+            <p>FATAL_USER_ERROR_0x0000000</p>
+            <br>
+            <p class="blink">Reverting system state...</p>
+        </div>
+
+        <div id="recovery-screen">
+            <div class="rec-header">⚠️ CRITICAL FAILURE DETECTED ⚠️</div>
+            <div class="rec-timer">TIME REMAINING: <span id="timer-val">60</span>s</div>
+            <div class="rec-log" id="rec-log">
+                SISTEMA CORROMPIDO. INICIANDO PROTOCOLO DE EMERGÊNCIA.<br>
+                DIGITE OS COMANDOS ABAIXO PARA RESTAURAR O KERNEL:<br>
+                ---------------------------------------------------<br>
+            </div>
+            <div class="rec-target" id="rec-target">COMANDO NECESSÁRIO: <span id="target-cmd">CHKDSK /F</span></div>
+            <div class="rec-input-area">
+                <span>ADMIN@RECOVERY:~#</span>
+                <input type="text" id="rec-input" autocomplete="off">
+            </div>
+        </div>
+
+        <div id="terminal-content">
+            <div id="hud">
+                <span id="hud-level">SYSTEM: IDLE</span>
+                <span id="hud-sanity">SANIDADE: 100%</span>
+            </div>
+            
+            <div id="game-log"></div>
+
+            <div id="input-line">
+                <span id="prompt">C:\LOGIN></span>
+                <input type="text" id="cmd-input" autocomplete="off">
+                <span class="cursor">_</span>
+            </div>
+        </div>
+    </div>
+
+   <div id="controls-area">
+        <button class="retro-btn small-btn" id="mute-btn">🔊 SOM: ON</button>
+	<button class="retro-btn small-btn" onclick="clearHighScores()" style="border-color:#500; color:#a55;">✖ RESET SCORE</button>
+        <div class="btn-group">
+            <button class="retro-btn" data-key="A">A</button>
+            <button class="retro-btn" data-key="B">B</button>
+            <button class="retro-btn" data-key="C">C</button>
+            <button class="retro-btn" data-key="D">D</button>
+        </div>
+    </div>
+</div>
+
+<script src="questions.js"></script>
+<script src="script.js"></script> 
+</body>
+</html>
